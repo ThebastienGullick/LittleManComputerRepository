@@ -1,7 +1,15 @@
-     INP
-        STA 99
-        INP
-        ADD 99
-        OUT
-        HLT
-// Output the sum of two inputs added together
+//ADDING TWO INPUTS TOGETHER
+// the comments not line up if pasted into little man computer so if it doesnt work thats why
+INP 
+//takes an input aka the first number
+STA 99 
+//stores it in address 99
+INP  
+//gets the second input 
+ADD 99 //Adds the first input which is stored in the 99th register to the 2nd number
+OUT  
+// Outputs the result
+HLT 
+//ends the program
+
+

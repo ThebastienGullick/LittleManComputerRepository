@@ -4,7 +4,7 @@
 <hr>
 <h2>navigation of this reposrity</h2>
 <p align="center">
-  <a href="#Demos">Little Man Computer Project Demos</a> -
+  <a href="#demos">Little Man Computer Project Demos</a> -
   <a href="#guidetoassemblycode.txt">My guide to writing in assembly</a> -
   <a href="#BigProjects">Big projects I made In assembly</a> 
   

@@ -1,15 +1,22 @@
-      lda space
-        sta char
-loop    lda char
-        otc
-        add one
-        sta char
-        sub max
-        brz end
-        bra loop
-end     hlt
-space   dat 32
-one     dat 1
-max     dat 127
-char    dat
-// output the basic ASCII characters
+// this prints the ascii characters
+//I improved the formating from my earlier one so I hope its more clearer to understand
+
+        LDA space    // loads value stored in accumilator
+        STA char     // stores the fetched value from accumulator into char
+
+loop    LDA char     // loads current character value
+        OTC          // outputs accumulator as an ascii charector
+        ADD one      // adds 1 to accumulator
+        STA char     // stores the new and next character value to char
+        SUB max      // takes away 127 from it 
+        BRZ end      // if equals zero skip to end
+        BRA loop     // else we go agien!
+
+end     HLT          // stops the pogram
+
+space   DAT 32       // store 32 (ASCII space character)
+one     DAT 1        // store 1 (used to increase the character)
+max     DAT 127      // store 127 (the final ASCII value)
+char    DAT          // memory location for current charector
+
+// Output the basic ASCII characters

@@ -2,6 +2,14 @@
 <p> Made for me to store and record my learning of assembly and put it on internet to help you </p>
 <p> This repositry was made for https://www.peterhigginson.co.uk/lmc</p>
 <hr>
+<h2>navigation of this reposrity</h2>
+<p align="center">
+  <a href="#Demos">Little Man Computer Project Demos</a> -
+  <a href="#guidetoassemblycode.txt">My guide to writing in assembly</a> -
+  <a href="#BigProjects">Big projects I made In assembly</a> 
+  
+</p>
+<hr>
 <h2>Main Commands</h2>
 <p> I didn't make this directly for others but realised it could help other so the first thing I want to state is all the commands and how they work 
 as I feel there arnt a lot of good resorces explaining assembly code well. If you go in my demos I have explained fully what every line does</p>

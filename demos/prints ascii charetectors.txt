@@ -19,4 +19,3 @@ one     DAT 1        // store 1 (used to increase the character)
 max     DAT 127      // store 127 (the final ASCII value)
 char    DAT          // memory location for current charector
 
-// Output the basic ASCII characters
